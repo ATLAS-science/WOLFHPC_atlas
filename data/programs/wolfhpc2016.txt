@@ -1,0 +1,8 @@
+# WOLFHPC 2016 (6th WOLFHPC), held with SC 2016
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+Devito: Automated Fast Finite Difference Computation | Navjot Kukreja {Navjot Kukreja Dblpbifxaejd}; Mathias Louboutin {Mathias Louboutin Dblpbifxahah}; Felippe Vieira {Felippe Vieira Dblpbifxbbbc}; Fabio Luporini {Fabio Luporini Dblpdhxbafef}; Michael Lange {Michael Lange Dblpccxbajejyb}; Gerard Gorman {Gerard Gorman Dblpaixjjjb}
+Automatic Mapping of Array Operations to Specific Architectures | Simon Andreas Frimann Lund {Simon Andreas Frimann Lund Dblpbcaxhedh}; Mads Ruben Burgdorff Kristensen {Mads Ruben Burgdorff Kristensen Dblpiixhede}; Brian Vinter {Brian Vinter Dblpdaxcfcb}
+Efficient Parallelization of MATLAB Stencil Applications for Multi-core Clusters | Johannes Spazier {Johannes Spazier Dblphdxihgj}; Steffen Christgau {Steffen Christgau Dblpefxbabac}; Bettina Schnor {Bettina Schnor Dblpbfxecjf}
+YASK - Yet Another Stencil Kernel: A Framework for HPC Stencil Code-Generation and Tuning | Charles Yount {Charles Yount Dblpbfxehab}; Josh Tobin {Josh Tobin Dblpbjexdeij}; Alexander Breuer {Alexander Breuer Dblpbcbxeafa}; Alejandro Duran {Alejandro Duran Dblpeexccjb}

@@ -1,0 +1,21 @@
+# All WOLFHPC workshops. Each was held together with a bigger conference (host): sc = SC (International Conference for High Performance Computing, Networking, Storage and Analysis), ics = ICS (ACM International Conference on Supercomputing).
+# In the joint atlas of all conferences the galaxy of this workshop lies partly inside each host galaxy,
+# as much as its share of the editions held there.
+#
+# n        entry number here (1, 2, 3...); the workshop's own number is in the comment
+# year     year it took place
+# dates    dates of the workshop
+# place    city and country: the place of the host conference that year
+# web      the record of the proceedings (dblp page or DOI) or the programme page
+# program  the file in data/programs/ with its papers ("" = not found yet)
+# checked  true when the dates were read and the papers are in
+# host     the conference it was held together with that year (none = held on its own)
+# Made by tools/import_items.py from data/sources/editions.tsv.
+
+- {n: 1, year: 2011, dates: "May 31, 2011", place: "Tucson, Arizona, USA", web: "https://hpc.pnl.gov/conf/wolfhpc/2011/", program: "wolfhpc2011.txt", checked: true, host: ics}   # 1st WOLFHPC
+- {n: 2, year: 2012, dates: "November 2012", place: "Salt Lake City, Utah, USA", web: "", program: "", checked: false, host: sc}   # 2nd WOLFHPC
+- {n: 3, year: 2013, dates: "November 18, 2013", place: "Denver, Colorado, USA", web: "https://hpc.pnl.gov/conf/wolfhpc/2013/schedule.html", program: "wolfhpc2013.txt", checked: true, host: sc}   # 3rd WOLFHPC
+- {n: 4, year: 2014, dates: "November 2014", place: "New Orleans, Louisiana, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7101553/proceeding", program: "wolfhpc2014.txt", checked: true, host: sc}   # 4th WOLFHPC
+- {n: 5, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://doi.org/10.1145/2830018", program: "wolfhpc2015.txt", checked: true, host: sc}   # 5th WOLFHPC
+- {n: 6, year: 2016, dates: "November 14, 2016", place: "Salt Lake City, Utah, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7835818/proceeding", program: "wolfhpc2016.txt", checked: true, host: sc}   # 6th WOLFHPC
+- {n: 7, year: 2017, dates: "November 17, 2017", place: "Denver, Colorado, USA", web: "", program: "", checked: false, host: sc}   # 7th WOLFHPC
