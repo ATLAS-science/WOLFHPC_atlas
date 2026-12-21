@@ -13,7 +13,7 @@
 # Made by tools/import_items.py from data/sources/editions.tsv.
 
 - {n: 1, year: 2011, dates: "May 31, 2011", place: "Tucson, Arizona, USA", web: "https://hpc.pnl.gov/conf/wolfhpc/2011/", program: "wolfhpc2011.txt", checked: true, host: ics}   # 1st WOLFHPC
-- {n: 2, year: 2012, dates: "November 2012", place: "Salt Lake City, Utah, USA", web: "", program: "", checked: false, host: sc}   # 2nd WOLFHPC
+- {n: 2, year: 2012, dates: "November 2012", place: "Salt Lake City, Utah, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/6494369/proceeding", program: "wolfhpc2012.txt", checked: true, host: sc}   # 2nd WOLFHPC
 - {n: 3, year: 2013, dates: "November 18, 2013", place: "Denver, Colorado, USA", web: "https://hpc.pnl.gov/conf/wolfhpc/2013/schedule.html", program: "wolfhpc2013.txt", checked: true, host: sc}   # 3rd WOLFHPC
 - {n: 4, year: 2014, dates: "November 2014", place: "New Orleans, Louisiana, USA", web: "https://ieeexplore.ieee.org/xpl/conhome/7101553/proceeding", program: "wolfhpc2014.txt", checked: true, host: sc}   # 4th WOLFHPC
 - {n: 5, year: 2015, dates: "November 15, 2015", place: "Austin, Texas, USA", web: "https://doi.org/10.1145/2830018", program: "wolfhpc2015.txt", checked: true, host: sc}   # 5th WOLFHPC

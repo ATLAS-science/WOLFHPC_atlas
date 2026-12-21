@@ -13,6 +13,10 @@ edition	kind	title	people	source
 2011	paper	Experiences with Achieving Portability across Heterogeneous Architectures	Lukasz G. Szafaryn#124/2029;Todd Gamblin#19/6505;Bronis R. de Supinski#85/5840;Kevin Skadron#s/KevinSkadron	https://hpc.pnl.gov/conf/wolfhpc/2011/proc.html
 2011	paper	High-Performance Computing for Stencil Computations Using a High-Level Domain-Specific Language	Justin Holewinski#94/11514;Tom Henretty#43/7751;Kevin Stock#37/9299;Louis-Noël Pouchet#41/5129;Atanas Rountev#83/1412;P. Sadayappan#s/PSadayappan	https://hpc.pnl.gov/conf/wolfhpc/2011/proc.html
 2011	paper	Embedding OpenCL in C++ for Expressive GPU Programming	Orion Sky Lawlor#25/2967	https://hpc.pnl.gov/conf/wolfhpc/2011/proc.html
+2012	paper	PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes	Florian Rathgeber#129/5664;Graham R. Markall#55/8769;Lawrence Mitchell#93/11467;Nicolas Loriant#65/3669;David A. Ham#22/8771;Carlo Bertolli#02/115;Paul H. J. Kelly#60/732	dblp:conf/sc/RathgeberMMLHBK12
+2012	paper	A Parallel Unstructured Mesh Infrastructure	E. Seegyoung Seol#55/4986;Cameron W. Smith#148/1232;Daniel Ibanez#47/10854;Mark S. Shephard#76/5118	dblp:conf/sc/SeolSIS12
+2012	paper	Towards Domain-Specific Computing for Stencil Codes in HPC	Richard Membarth#44/7182;Frank Hannig#94/1143;Jürgen Teich#t/JurgenTeich;Harald Köstler#41/5505	dblp:conf/sc/MembarthHTK12
+2012	paper	Zero-Overhead Interfaces for High-Performance Computing Libraries and Kernels	Andreas Schäfer#78/3834-6;Dietmar Fey#09/4727	dblp:conf/sc/SchaferF12
 2013	keynote	What Parallel HLLs Need	Laxmikant V. Kalé#k/LaxmikantVKale	https://hpc.pnl.gov/conf/wolfhpc/2013/schedule.html
 2013	keynote	Adjusting to Exascale Computing - Do DSLs Stand a Chance?	Patrick S. McCormick#147/4103	https://hpc.pnl.gov/conf/wolfhpc/2013/schedule.html
 2013	paper	A Case Study on Multi-Component Multi-Cluster Interaction with an AMR Solver	Atanas Atanasov#14/9637;Hans-Joachim Bungartz#b/HansJoachimBungartz;Kristof Unterweger#116/5254;Tobias Weinzierl#68/6473;Roland Wittmann#147/7233	https://hpc.pnl.gov/conf/wolfhpc/2013/schedule.html

@@ -1,0 +1,8 @@
+# WOLFHPC 2012 (2nd WOLFHPC), held with SC 2012
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes | Florian Rathgeber {Florian Rathgeber Dblpbcjxfgge}; Graham R. Markall {Graham R. Markall Dblpffxihgj}; Lawrence Mitchell {Lawrence Mitchell Dblpjdxbbegh}; Nicolas Loriant {Nicolas Loriant Dblpgfxdggj}; David A. Ham {David A. Ham Dblpccxihhb}; Carlo Bertolli {Carlo Bertolli Dblpacxbbf}; Paul H. J. Kelly {Paul H. J. Kelly Dblpgaxhdc}
+A Parallel Unstructured Mesh Infrastructure | E. Seegyoung Seol {E. Seegyoung Seol Dblpffxejig}; Cameron W. Smith {Cameron W. Smith Dblpbeixbcdc}; Daniel Ibanez {Daniel Ibanez Dblpehxbaife}; Mark S. Shephard {Mark S. Shephard Dblphgxfbbi}
+Towards Domain-Specific Computing for Stencil Codes in HPC | Richard Membarth {Richard Membarth Dblpeexhbic}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}; Harald Köstler {Harald Köstler Dblpebxffaf}
+Zero-Overhead Interfaces for High-Performance Computing Libraries and Kernels | Andreas Schäfer {Andreas Schäfer Dblphixdideyg}; Dietmar Fey {Dietmar Fey Dblpajxehch}
