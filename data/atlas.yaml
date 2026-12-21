@@ -1,0 +1,21 @@
+# Settings of the WOLFHPC atlas. Read by tools/build_atlas.py.
+id: wolfhpc
+short: "WOLFHPC"
+name: "International Workshop on Domain-Specific Languages and High-Level Frameworks for High Performance Computing"
+edition_word: workshop
+repo: https://github.com/ZeboZebo702/WOLFHPC_atlas
+site: https://zebozebo702.github.io/WOLFHPC_atlas/
+intro: >-
+  Every circle is a person who gave a paper or a talk at WOLFHPC, the International Workshop on Domain-Specific Languages and High-Level Frameworks for High Performance Computing:
+  a workshop on domain-specific languages and high-level programming frameworks for supercomputers. It began in 2011 with ICS in Tucson and met with SC every year from 2012 to 2017.
+  It met with bigger conferences, but it has its own organizers and programme committee.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The papers and their authors come from dblp, which gives every author an id of their own.
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the papers of 2012 and 2017 (the programme pages are not read yet), and the sessions and session chairs.
+talks_note: >-
+  Keynotes, invited talks and panels are shown with a label and counted apart from the papers; turn them off
+  with the box “talks, panels and session chairs”.

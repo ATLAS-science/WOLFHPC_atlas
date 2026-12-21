@@ -1,0 +1,12 @@
+# WOLFHPC 2013 (3rd WOLFHPC), held with SC 2013
+# source: https://hpc.pnl.gov/conf/wolfhpc/2013/schedule.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@keynote What Parallel HLLs Need | Laxmikant V. Kalé {Laxmikant V. Kalé Dblpkxlaxmikantvkale}
+@keynote Adjusting to Exascale Computing - Do DSLs Stand a Chance? | Patrick S. McCormick {Patrick S. McCormick Dblpbehxebad}
+A Case Study on Multi-Component Multi-Cluster Interaction with an AMR Solver | Atanas Atanasov {Atanas Atanasov Dblpbexjgdh}; Hans-Joachim Bungartz {Hans-Joachim Bungartz Dblpbxhansjoachimbungartz}; Kristof Unterweger {Kristof Unterweger Dblpbbgxfcfe}; Tobias Weinzierl {Tobias Weinzierl Dblpgixgehd}; Roland Wittmann {Roland Wittmann Dblpbehxhcdd}
+ICON DSL: A Domain Specific Language for Climate Modeling | Raul Torres {Raul Torres Dblpcaexeejc}; Leonidas Linardakis {Leonidas Linardakis Dblpigxebfd}; Julian M. Kunkel {Julian M. Kunkel Dblpgbxbeai}; Thomas Ludwig {Thomas Ludwig Dblplxthomasludwigc}
+Tiling as a Durable Abstraction for Parallelism and Data Locality | Didem Unat {Didem Unat Dblpjgxcjjh}; Cy P. Chan {Cy P. Chan Dblpfaxhagc}; Weiqun Zhang {Weiqun Zhang Dblpabxiigh}; John B. Bell {John B. Bell Dblpbfxhfig}; John Shalf {John Shalf Dblpeaxcbjh}
+Preliminary Scaling Results on Multiple Hybrid Nodes of Knights Corner and Sandy Bridge Processors | Tan Nguyen {Tan Nguyen Dblphexjhhfyb}; Scott B. Baden {Scott B. Baden Dblphexbcec}
+A Composable Domain Specific Language Extension for Spatio-Temporal Data Mining | Matthew Le {Matthew Le Dblpbddxbhhh}; Kevin Williams {Kevin Williams Dblpbgxecch}; Eric Van Wyk {Eric Van Wyk Dblpdjxgjih}
+OpenFortran: Extending Fortran with Meta-programming | Songqing Yue {Songqing Yue Dblpegxijgi}; Jeff Gray {Jeff Gray Dblpgxjeffreyggray}

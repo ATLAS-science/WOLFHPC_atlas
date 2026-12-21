@@ -1,0 +1,17 @@
+# WOLFHPC 2011 (1st WOLFHPC), held with ICS 2011
+# source: https://hpc.pnl.gov/conf/wolfhpc/2011/proc.html (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+@invited The FLASH Framework: from Giga to Exa-scale | Anshu Dubey {Anshu Dubey Dblphjxgdee}
+@invited Metanumerical computing for PDE: accomplishments and opportunities for high-level finite element tools | Robert C. Kirby {Robert C. Kirby Dblpjhxbjae}
+@invited Seeking a Sustainable Model for HPC Software | Robert J. Harrison {Robert J. Harrison Dblphaxdgeg}
+@invited Taming Heterogeneous Parallelism with Domain Specific Languages | Kunle Olukotun {Kunle Olukotun Dblpoxkunleolukotun}
+Automated Code Generation and High-Level Code Optimization in the Cactus Framework | Ian Hinder {Ian Hinder Dblpedxfgag}; Erik Schnetter {Erik Schnetter Dblphjxbhbg}; Gabrielle Allen {Gabrielle Allen Dblphaxehff}; Steven R. Brandt {Steven R. Brandt Dblpibxifhg}; Frank Löffler
+Automatic Parallelization of Vector Parallel Codes for Preconditioned Iterative Solvers | Oleg Batrashev {Oleg Batrashev Dblpjhxeade}; Eero Vainikko {Eero Vainikko Dblpghxbjei}
+How a Domain-Specific Language Enables the Automation of Optimized Code for Dense Linear Algebra | Bryan Marker {Bryan Marker Dblpgaxcich}; Don S. Batory {Don S. Batory Dblpbxdsbatory}; Jack Poulson {Jack Poulson Dblpgfxbajfe}; Robert A. van de Geijn {Robert A. van de Geijn Dblpgxrobertavandegeijn}
+Using the Global Arrays Toolkit to Reimplement Python's NumPy for Distributed Computation | Jeff Daily {Jeff Daily Dblpgjxhgdj}; Robert R. Lewis {Robert R. Lewis Dblpcfxecgd}
+Evolving the Tensor Contraction Engine for Next-Generation Multi-petaflop Supercomputers | Jeff R. Hammond {Jeff R. Hammond Dblpeaxbabaf}; A. Eugene DePrince III
+The Super Instruction Architecture: A Language and Runtime System for Tensor Algebra with Very Large Arrays | Beverly A. Sanders {Beverly A. Sanders Dblphhxbij}; Erik Deumens {Erik Deumens Dblpfhxecje}; Victor Lotrich {Victor Lotrich Dblpahxdcbf}; Nakul Jindal {Nakul Jindal Dblpbddxdgee}
+Experiences with Achieving Portability across Heterogeneous Architectures | Lukasz G. Szafaryn {Lukasz G. Szafaryn Dblpbcexcacj}; Todd Gamblin {Todd Gamblin Dblpbjxgfaf}; Bronis R. de Supinski {Bronis R. de Supinski Dblpifxfiea}; Kevin Skadron {Kevin Skadron Dblpsxkevinskadron}
+High-Performance Computing for Stencil Computations Using a High-Level Domain-Specific Language | Justin Holewinski {Justin Holewinski Dblpjexbbfbe}; Tom Henretty {Thomas Henretty Dblpedxhhfb}; Kevin Stock {Kevin Stock Dblpdhxjcjj}; Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}; Atanas Rountev {Atanas Rountev Dblpidxbebc}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
+Embedding OpenCL in C++ for Expressive GPU Programming | Orion Sky Lawlor {Orion Sky Lawlor Dblpcfxcjgh}

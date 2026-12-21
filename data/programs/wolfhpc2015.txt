@@ -1,0 +1,11 @@
+# WOLFHPC 2015 (5th WOLFHPC), held with SC 2015
+# source: dblp (conf/sc) (see the last field of each row in data/sources/items.tsv)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp XML dump of 2026-12-04, read 2026-12-20.
+# GAP: no sessions or session chairs yet.
+From DSL to HPC component-based runtime: a multi-stencil DSL case study | Julien Bigot {Julien Bigot Dblpafxcejf}; Hélène Coullon {Hélène Coullon Dblpijxicec}; Christian Pérez {Christian Pérez Dblpfaxeeee}
+Puffin: an embedded domain-specific language for existing unstructured hydrodynamics codes | Christopher Earl {Christopher Earl Dblpibxidbh}
+FDPS: a novel framework for developing high-performance particle simulation codes for distributed-memory systems | Masaki Iwasawa {Masaki Iwasawa Dblpbhgxciae}; Ataru Tanikawa {Ataru Tanikawa Dblpbhgxcgid}; Natsuki Hosono {Natsuki Hosono Dblpbhgxchhh}; Keigo Nitadori {Keigo Nitadori Dblpiexhffc}; Takayuki Muranushi {Takayuki Muranushi Dblphjxbbcgf}; Junichiro Makino {Junichiro Makino Dblpbdxedb}
+Enhancing domain specific language implementations through ontology | Chunhua Liao {Chunhua Liao Dblpeexgehi}; Pei-Hung Lin {Pei-Hung Lin Dblpgcxhfif}; Daniel J. Quinlan {Daniel J. Quinlan Dblpbdxcbhg}; Yue Zhao {Yue Zhao Dblpeixhgybb}; Xipeng Shen {Xipeng Shen Dblpdgxebhc}
+Optimizing the LULESH stencil code using concurrent collections | Chenyang Liu {Chenyang Liu Dblpbdaxccii}; Milind Kulkarni {Milind Kulkarni Dblpehxbaad}
+Reducing overhead in the Uintah framework to support short-lived tasks on GPU-heterogeneous architectures | Brad Peterson {Brad Peterson Dblpbhgxchif}; Harish Kumar Dasari {Harish Kumar Dasari Dblpbfgxhdjf}; Alan Humphrey {Alan Humphrey Dblpfjxihdc}; James C. Sutherland {James C. Sutherland Dblpjjxbbbee}; Tony Saad {Tony Saad Dblpbdbxfabd}; Martin Berzins {Martin Berzins Dblpbxmartinberzins}
+SDSLc: a multi-target domain-specific compiler for stencil computations | Prashant Singh Rawat {Prashant Singh Rawat Dblpbjxbaghc}; Martin Kong {Martin Kong Dblpbdaxggdd}; Thomas Henretty {Thomas Henretty Dblpedxhhfb}; Justin Holewinski {Justin Holewinski Dblpjexbbfbe}; Kevin Stock {Kevin Stock Dblpdhxjcjj}; Louis-Noël Pouchet {Louis-Noël Pouchet Dblpebxfbcj}; J. Ramanujam {J. Ramanujam Dblprxjramanujam}; Atanas Rountev {Atanas Rountev Dblpidxbebc}; P. Sadayappan {P. Sadayappan Dblpsxpsadayappan}
