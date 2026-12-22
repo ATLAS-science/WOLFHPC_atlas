@@ -1,45 +1,45 @@
-edition,year,kind,title,people,session,programme
-1,2011,invited,The FLASH Framework: from Giga to Exa-scale,Anshu Dubey,,wolfhpc2011.txt
-1,2011,invited,Metanumerical computing for PDE: accomplishments and opportunities for high-level finite element tools,Robert C. Kirby,,wolfhpc2011.txt
-1,2011,invited,Seeking a Sustainable Model for HPC Software,Robert J. Harrison,,wolfhpc2011.txt
-1,2011,invited,Taming Heterogeneous Parallelism with Domain Specific Languages,Kunle Olukotun,,wolfhpc2011.txt
-1,2011,paper,Automated Code Generation and High-Level Code Optimization in the Cactus Framework,Ian Hinder; Erik Schnetter; Gabrielle Allen; Steven R. Brandt; Frank Löffler,,wolfhpc2011.txt
-1,2011,paper,Automatic Parallelization of Vector Parallel Codes for Preconditioned Iterative Solvers,Oleg Batrashev; Eero Vainikko,,wolfhpc2011.txt
-1,2011,paper,How a Domain-Specific Language Enables the Automation of Optimized Code for Dense Linear Algebra,Bryan Marker; Don S. Batory; Jack Poulson; Robert A. van de Geijn,,wolfhpc2011.txt
-1,2011,paper,Using the Global Arrays Toolkit to Reimplement Python's NumPy for Distributed Computation,Jeff Daily; Robert R. Lewis,,wolfhpc2011.txt
-1,2011,paper,Evolving the Tensor Contraction Engine for Next-Generation Multi-petaflop Supercomputers,Jeff R. Hammond; A. Eugene DePrince III,,wolfhpc2011.txt
-1,2011,paper,The Super Instruction Architecture: A Language and Runtime System for Tensor Algebra with Very Large Arrays,Beverly A. Sanders; Erik Deumens; Victor Lotrich; Nakul Jindal,,wolfhpc2011.txt
-1,2011,paper,Experiences with Achieving Portability across Heterogeneous Architectures,Lukasz G. Szafaryn; Todd Gamblin; Bronis R. de Supinski; Kevin Skadron,,wolfhpc2011.txt
-1,2011,paper,High-Performance Computing for Stencil Computations Using a High-Level Domain-Specific Language,Justin Holewinski; Thomas Henretty; Kevin Stock; Louis-Noël Pouchet; Atanas Rountev; P. Sadayappan,,wolfhpc2011.txt
-1,2011,paper,Embedding OpenCL in C++ for Expressive GPU Programming,Orion Sky Lawlor,,wolfhpc2011.txt
-2,2012,paper,PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes,Florian Rathgeber; Graham R. Markall; Lawrence Mitchell; Nicolas Loriant; David A. Ham; Carlo Bertolli; Paul H. J. Kelly,,wolfhpc2012.txt
-2,2012,paper,A Parallel Unstructured Mesh Infrastructure,E. Seegyoung Seol; Cameron W. Smith; Daniel Ibanez; Mark S. Shephard,,wolfhpc2012.txt
-2,2012,paper,Towards Domain-Specific Computing for Stencil Codes in HPC,Richard Membarth; Frank Hannig; Jürgen Teich; Harald Köstler,,wolfhpc2012.txt
-2,2012,paper,Zero-Overhead Interfaces for High-Performance Computing Libraries and Kernels,Andreas Schäfer; Dietmar Fey,,wolfhpc2012.txt
-3,2013,keynote,What Parallel HLLs Need,Laxmikant V. Kalé,,wolfhpc2013.txt
-3,2013,keynote,Adjusting to Exascale Computing - Do DSLs Stand a Chance?,Patrick S. McCormick,,wolfhpc2013.txt
-3,2013,paper,A Case Study on Multi-Component Multi-Cluster Interaction with an AMR Solver,Atanas Atanasov; Hans-Joachim Bungartz; Kristof Unterweger; Tobias Weinzierl; Roland Wittmann,,wolfhpc2013.txt
-3,2013,paper,ICON DSL: A Domain Specific Language for Climate Modeling,Raul Torres; Leonidas Linardakis; Julian M. Kunkel; Thomas Ludwig,,wolfhpc2013.txt
-3,2013,paper,Tiling as a Durable Abstraction for Parallelism and Data Locality,Didem Unat; Cy P. Chan; Weiqun Zhang; John B. Bell; John Shalf,,wolfhpc2013.txt
-3,2013,paper,Preliminary Scaling Results on Multiple Hybrid Nodes of Knights Corner and Sandy Bridge Processors,Tan Nguyen; Scott B. Baden,,wolfhpc2013.txt
-3,2013,paper,A Composable Domain Specific Language Extension for Spatio-Temporal Data Mining,Matthew Le; Kevin Williams; Eric Van Wyk,,wolfhpc2013.txt
-3,2013,paper,OpenFortran: Extending Fortran with Meta-programming,Songqing Yue; Jeff Gray,,wolfhpc2013.txt
-4,2014,paper,PTG: an abstraction for unhindered parallelism,Anthony Danalis; George Bosilca; Aurélien Bouteiller; Thomas Hérault; Jack J. Dongarra,,wolfhpc2014.txt
-4,2014,paper,A data flow language to develop high performance computing DSLs,Alejandro Fernández; Vicenç Beltran; Sergi Mateo; Tomasz Patejko; Eduard Ayguadé,,wolfhpc2014.txt
-4,2014,paper,HSLOT: the HERCULES scriptable loop transformations engine,Christos Kartsaklis; Eunjung Park; John Cavazos,,wolfhpc2014.txt
-4,2014,paper,Exploring the construction of a domain-aware toolchain for high-performance computing,Patrick S. McCormick; Christine Sweeney; Nick Moss; Dean Prichard; Samuel K. Gutierrez; Kei Davis; Jamaludin Mohd-Yusof,,wolfhpc2014.txt
-4,2014,paper,Target-specific refinement of multigrid codes,Richard Membarth; Philipp Slusallek; Marcel Köster; Roland Leißa; Sebastian Hack,,wolfhpc2014.txt
-4,2014,paper,GridPACK™: a framework for developing power grid simulations on high performance computing platforms,Bruce Palmer; William A. Perkins; Yousu Chen; Shuangshuang Jin; David Callahan; Kevin Glass; Ruisheng Diao; Mark Rice; Stephen T. Elbert; Mallikarjuna Vallem; Zhenyu (Henry) Huang,,wolfhpc2014.txt
-4,2014,paper,The OPS domain specific abstraction for multi-block structured grid computations,István Z. Reguly; Gihan R. Mudalige; Michael B. Giles; Dan Curran; Simon McIntosh-Smith,,wolfhpc2014.txt
-4,2014,paper,ExaSlang: a domain-specific language for highly scalable multigrid solvers,Christian Schmitt; Sebastian Kuckuk; Frank Hannig; Harald Köstler; Jürgen Teich,,wolfhpc2014.txt
-5,2015,paper,From DSL to HPC component-based runtime: a multi-stencil DSL case study,Julien Bigot; Hélène Coullon; Christian Pérez,,wolfhpc2015.txt
-5,2015,paper,Puffin: an embedded domain-specific language for existing unstructured hydrodynamics codes,Christopher Earl,,wolfhpc2015.txt
-5,2015,paper,FDPS: a novel framework for developing high-performance particle simulation codes for distributed-memory systems,Masaki Iwasawa; Ataru Tanikawa; Natsuki Hosono; Keigo Nitadori; Takayuki Muranushi; Junichiro Makino,,wolfhpc2015.txt
-5,2015,paper,Enhancing domain specific language implementations through ontology,Chunhua Liao; Pei-Hung Lin; Daniel J. Quinlan; Yue Zhao; Xipeng Shen,,wolfhpc2015.txt
-5,2015,paper,Optimizing the LULESH stencil code using concurrent collections,Chenyang Liu; Milind Kulkarni,,wolfhpc2015.txt
-5,2015,paper,Reducing overhead in the Uintah framework to support short-lived tasks on GPU-heterogeneous architectures,Brad Peterson; Harish Kumar Dasari; Alan Humphrey; James C. Sutherland; Tony Saad; Martin Berzins,,wolfhpc2015.txt
-5,2015,paper,SDSLc: a multi-target domain-specific compiler for stencil computations,Prashant Singh Rawat; Martin Kong; Thomas Henretty; Justin Holewinski; Kevin Stock; Louis-Noël Pouchet; J. Ramanujam; Atanas Rountev; P. Sadayappan,,wolfhpc2015.txt
-6,2016,paper,Devito: Automated Fast Finite Difference Computation,Navjot Kukreja; Mathias Louboutin; Felippe Vieira; Fabio Luporini; Michael Lange; Gerard Gorman,,wolfhpc2016.txt
-6,2016,paper,Automatic Mapping of Array Operations to Specific Architectures,Simon Andreas Frimann Lund; Mads Ruben Burgdorff Kristensen; Brian Vinter,,wolfhpc2016.txt
-6,2016,paper,Efficient Parallelization of MATLAB Stencil Applications for Multi-core Clusters,Johannes Spazier; Steffen Christgau; Bettina Schnor,,wolfhpc2016.txt
-6,2016,paper,YASK - Yet Another Stencil Kernel: A Framework for HPC Stencil Code-Generation and Tuning,Charles Yount; Josh Tobin; Alexander Breuer; Alejandro Duran,,wolfhpc2016.txt
+edition,year,kind,title,people,session,track,programme
+1,2011,invited,The FLASH Framework: from Giga to Exa-scale,Anshu Dubey,,,wolfhpc2011.txt
+1,2011,invited,Metanumerical computing for PDE: accomplishments and opportunities for high-level finite element tools,Robert C. Kirby,,,wolfhpc2011.txt
+1,2011,invited,Seeking a Sustainable Model for HPC Software,Robert J. Harrison,,,wolfhpc2011.txt
+1,2011,invited,Taming Heterogeneous Parallelism with Domain Specific Languages,Kunle Olukotun,,,wolfhpc2011.txt
+1,2011,paper,Automated Code Generation and High-Level Code Optimization in the Cactus Framework,Ian Hinder; Erik Schnetter; Gabrielle Allen; Steven R. Brandt; Frank Löffler,,,wolfhpc2011.txt
+1,2011,paper,Automatic Parallelization of Vector Parallel Codes for Preconditioned Iterative Solvers,Oleg Batrashev; Eero Vainikko,,,wolfhpc2011.txt
+1,2011,paper,How a Domain-Specific Language Enables the Automation of Optimized Code for Dense Linear Algebra,Bryan Marker; Don S. Batory; Jack Poulson; Robert A. van de Geijn,,,wolfhpc2011.txt
+1,2011,paper,Using the Global Arrays Toolkit to Reimplement Python's NumPy for Distributed Computation,Jeff Daily; Robert R. Lewis,,,wolfhpc2011.txt
+1,2011,paper,Evolving the Tensor Contraction Engine for Next-Generation Multi-petaflop Supercomputers,Jeff R. Hammond; A. Eugene DePrince III,,,wolfhpc2011.txt
+1,2011,paper,The Super Instruction Architecture: A Language and Runtime System for Tensor Algebra with Very Large Arrays,Beverly A. Sanders; Erik Deumens; Victor Lotrich; Nakul Jindal,,,wolfhpc2011.txt
+1,2011,paper,Experiences with Achieving Portability across Heterogeneous Architectures,Lukasz G. Szafaryn; Todd Gamblin; Bronis R. de Supinski; Kevin Skadron,,,wolfhpc2011.txt
+1,2011,paper,High-Performance Computing for Stencil Computations Using a High-Level Domain-Specific Language,Justin Holewinski; Thomas Henretty; Kevin Stock; Louis-Noël Pouchet; Atanas Rountev; P. Sadayappan,,,wolfhpc2011.txt
+1,2011,paper,Embedding OpenCL in C++ for Expressive GPU Programming,Orion Sky Lawlor,,,wolfhpc2011.txt
+2,2012,paper,PyOP2: A High-Level Framework for Performance-Portable Simulations on Unstructured Meshes,Florian Rathgeber; Graham R. Markall; Lawrence Mitchell; Nicolas Loriant; David A. Ham; Carlo Bertolli; Paul H. J. Kelly,,,wolfhpc2012.txt
+2,2012,paper,A Parallel Unstructured Mesh Infrastructure,E. Seegyoung Seol; Cameron W. Smith; Daniel Ibanez; Mark S. Shephard,,,wolfhpc2012.txt
+2,2012,paper,Towards Domain-Specific Computing for Stencil Codes in HPC,Richard Membarth; Frank Hannig; Jürgen Teich; Harald Köstler,,,wolfhpc2012.txt
+2,2012,paper,Zero-Overhead Interfaces for High-Performance Computing Libraries and Kernels,Andreas Schäfer; Dietmar Fey,,,wolfhpc2012.txt
+3,2013,keynote,What Parallel HLLs Need,Laxmikant V. Kalé,,,wolfhpc2013.txt
+3,2013,keynote,Adjusting to Exascale Computing - Do DSLs Stand a Chance?,Patrick S. McCormick,,,wolfhpc2013.txt
+3,2013,paper,A Case Study on Multi-Component Multi-Cluster Interaction with an AMR Solver,Atanas Atanasov; Hans-Joachim Bungartz; Kristof Unterweger; Tobias Weinzierl; Roland Wittmann,,,wolfhpc2013.txt
+3,2013,paper,ICON DSL: A Domain Specific Language for Climate Modeling,Raul Torres; Leonidas Linardakis; Julian M. Kunkel; Thomas Ludwig,,,wolfhpc2013.txt
+3,2013,paper,Tiling as a Durable Abstraction for Parallelism and Data Locality,Didem Unat; Cy P. Chan; Weiqun Zhang; John B. Bell; John Shalf,,,wolfhpc2013.txt
+3,2013,paper,Preliminary Scaling Results on Multiple Hybrid Nodes of Knights Corner and Sandy Bridge Processors,Tan Nguyen; Scott B. Baden,,,wolfhpc2013.txt
+3,2013,paper,A Composable Domain Specific Language Extension for Spatio-Temporal Data Mining,Matthew Le; Kevin Williams; Eric Van Wyk,,,wolfhpc2013.txt
+3,2013,paper,OpenFortran: Extending Fortran with Meta-programming,Songqing Yue; Jeff Gray,,,wolfhpc2013.txt
+4,2014,paper,PTG: an abstraction for unhindered parallelism,Anthony Danalis; George Bosilca; Aurélien Bouteiller; Thomas Hérault; Jack J. Dongarra,,,wolfhpc2014.txt
+4,2014,paper,A data flow language to develop high performance computing DSLs,Alejandro Fernández; Vicenç Beltran; Sergi Mateo; Tomasz Patejko; Eduard Ayguadé,,,wolfhpc2014.txt
+4,2014,paper,HSLOT: the HERCULES scriptable loop transformations engine,Christos Kartsaklis; Eunjung Park; John Cavazos,,,wolfhpc2014.txt
+4,2014,paper,Exploring the construction of a domain-aware toolchain for high-performance computing,Patrick S. McCormick; Christine Sweeney; Nick Moss; Dean Prichard; Samuel K. Gutierrez; Kei Davis; Jamaludin Mohd-Yusof,,,wolfhpc2014.txt
+4,2014,paper,Target-specific refinement of multigrid codes,Richard Membarth; Philipp Slusallek; Marcel Köster; Roland Leißa; Sebastian Hack,,,wolfhpc2014.txt
+4,2014,paper,GridPACK™: a framework for developing power grid simulations on high performance computing platforms,Bruce Palmer; William A. Perkins; Yousu Chen; Shuangshuang Jin; David Callahan; Kevin Glass; Ruisheng Diao; Mark Rice; Stephen T. Elbert; Mallikarjuna Vallem; Zhenyu (Henry) Huang,,,wolfhpc2014.txt
+4,2014,paper,The OPS domain specific abstraction for multi-block structured grid computations,István Z. Reguly; Gihan R. Mudalige; Michael B. Giles; Dan Curran; Simon McIntosh-Smith,,,wolfhpc2014.txt
+4,2014,paper,ExaSlang: a domain-specific language for highly scalable multigrid solvers,Christian Schmitt; Sebastian Kuckuk; Frank Hannig; Harald Köstler; Jürgen Teich,,,wolfhpc2014.txt
+5,2015,paper,From DSL to HPC component-based runtime: a multi-stencil DSL case study,Julien Bigot; Hélène Coullon; Christian Pérez,,,wolfhpc2015.txt
+5,2015,paper,Puffin: an embedded domain-specific language for existing unstructured hydrodynamics codes,Christopher Earl,,,wolfhpc2015.txt
+5,2015,paper,FDPS: a novel framework for developing high-performance particle simulation codes for distributed-memory systems,Masaki Iwasawa; Ataru Tanikawa; Natsuki Hosono; Keigo Nitadori; Takayuki Muranushi; Junichiro Makino,,,wolfhpc2015.txt
+5,2015,paper,Enhancing domain specific language implementations through ontology,Chunhua Liao; Pei-Hung Lin; Daniel J. Quinlan; Yue Zhao; Xipeng Shen,,,wolfhpc2015.txt
+5,2015,paper,Optimizing the LULESH stencil code using concurrent collections,Chenyang Liu; Milind Kulkarni,,,wolfhpc2015.txt
+5,2015,paper,Reducing overhead in the Uintah framework to support short-lived tasks on GPU-heterogeneous architectures,Brad Peterson; Harish Kumar Dasari; Alan Humphrey; James C. Sutherland; Tony Saad; Martin Berzins,,,wolfhpc2015.txt
+5,2015,paper,SDSLc: a multi-target domain-specific compiler for stencil computations,Prashant Singh Rawat; Martin Kong; Thomas Henretty; Justin Holewinski; Kevin Stock; Louis-Noël Pouchet; J. Ramanujam; Atanas Rountev; P. Sadayappan,,,wolfhpc2015.txt
+6,2016,paper,Devito: Automated Fast Finite Difference Computation,Navjot Kukreja; Mathias Louboutin; Felippe Vieira; Fabio Luporini; Michael Lange; Gerard Gorman,,,wolfhpc2016.txt
+6,2016,paper,Automatic Mapping of Array Operations to Specific Architectures,Simon Andreas Frimann Lund; Mads Ruben Burgdorff Kristensen; Brian Vinter,,,wolfhpc2016.txt
+6,2016,paper,Efficient Parallelization of MATLAB Stencil Applications for Multi-core Clusters,Johannes Spazier; Steffen Christgau; Bettina Schnor,,,wolfhpc2016.txt
+6,2016,paper,YASK - Yet Another Stencil Kernel: A Framework for HPC Stencil Code-Generation and Tuning,Charles Yount; Josh Tobin; Alexander Breuer; Alejandro Duran,,,wolfhpc2016.txt
