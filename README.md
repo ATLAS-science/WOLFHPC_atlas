@@ -1,6 +1,6 @@
 # WOLFHPC Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/WOLFHPC_atlas/**
+**Open the atlas: https://atlas-science.github.io/WOLFHPC_atlas/**
 
 A map of the people of **WOLFHPC, the International Workshop on Domain-Specific Languages and High-Level Frameworks for High Performance Computing**: a workshop on domain-specific languages and high-level programming frameworks for supercomputers.
 

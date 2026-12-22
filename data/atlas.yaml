@@ -3,8 +3,8 @@ id: wolfhpc
 short: "WOLFHPC"
 name: "International Workshop on Domain-Specific Languages and High-Level Frameworks for High Performance Computing"
 edition_word: workshop
-repo: https://github.com/ZeboZebo702/WOLFHPC_atlas
-site: https://zebozebo702.github.io/WOLFHPC_atlas/
+repo: https://github.com/ATLAS-science/WOLFHPC_atlas
+site: https://atlas-science.github.io/WOLFHPC_atlas/
 intro: >-
   Every circle is a person who gave a paper or a talk at WOLFHPC, the International Workshop on Domain-Specific Languages and High-Level Frameworks for High Performance Computing:
   a workshop on domain-specific languages and high-level programming frameworks for supercomputers. It began in 2011 with ICS in Tucson and met with SC every year from 2012 to 2017.
